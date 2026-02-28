@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            text-align: center;
+        }
+
+        h2 {
+            margin-top: 20px;
+        }
+
+        /* ===== ТАБЛИЦЯ ===== */
+        table {
+            margin: 20px auto;
+            border-collapse: collapse;
+            width: 70%;
+            background-color: white;
+        }
+
+        th, td {
+            border: 2px solid #333;
+            padding: 10px;
+        }
+
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        tr:hover {
+            background-color: #e0f7e9;
+        }
+
+        /* ===== КНОПКА ===== */
+        .btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 15px 35px;
+            font-size: 20px;
+            text-decoration: none;
+            color: white;
+            background-color: #0077ff;
+            border-radius: 8px;
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #0056b3;
+            transform: scale(1.1);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+
+        /* ===== СПИСКИ ===== */
+        .lists {
+            width: 60%;
+            margin: 40px auto;
+            text-align: left;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Розклад для групи ГЗ-25 / КІ-25</h2>
+
+<table>
+    <tr>
+        <th>№ Пари</th>
+        <th>Предмет</th>
+        <th>Аудиторія</th>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Інформатика</td>
+        <td rowspan="2">Дистанційно</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Географія</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Математика</td>
+        <td>204</td>
+    </tr>
+</table>
+
+<!-- КНОПКА-ПОСИЛАННЯ -->
+<a href="https://bkeipr.com/index.php/2-uncategorised/87-categoties-stabilnij-abo-zmini/" target="_blank" class="btn">
+    Розклад
+</a>
+
+<!-- СПИСКИ -->
+<div class="lists">
+    <h3>Нумерований список</h3>
+    <ol>
+        <li>Інформатика</li>
+        <li>Географія</li>
+        <li>Математика</li>
+    </ol>
+
+    <h3>Маркований список</h3>
+    <ul>
+        <li>Комп'ютерна інженерія</li>
+        <li>Геодезія</li>
+        <li>Програмування</li>
+    </ul>
+</div>
+
+</body>
+</html>
